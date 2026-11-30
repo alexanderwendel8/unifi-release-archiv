@@ -1,8 +1,44 @@
 {
   "kategorie": "network-application",
   "feed": "https://community.ui.com/rss/releases/x/e6712595-81bb-4829-8e42-9e2630fabcfe",
-  "zuletzt_abgerufen": "2026-11-26T04:54:38+00:00",
+  "zuletzt_abgerufen": "2026-11-30T16:52:17+00:00",
   "releases": [
+    {
+      "id": "d5c47b21-996c-4386-bee9-18643d92b2e7",
+      "kategorie": "network-application",
+      "version": "11.1.61",
+      "titel": "UniFi Network Application 11.1.61",
+      "link": "https://community.ui.com/releases/UniFi-Network-Application-11-1-61/d5c47b21-996c-4386-bee9-18643d92b2e7",
+      "veroeffentlicht": "2026-11-30T16:30:26+00:00",
+      "kanal": "unbekannt",
+      "stable_freigaben": [],
+      "abschnitte": {
+        "Overview": [
+          "UniFi Network Application 11.1.61 includes the improvements and bugfixes listed below."
+        ],
+        "Improvements": [
+          "Improved Device Template orchestration resiliency.",
+          "Improved Personal WiFi password support by allowing networks without Network Isolation enabled.",
+          "Improved database migration resiliency.",
+          "Improved application stability."
+        ],
+        "Bugfixes": [
+          "Fixed inconsistent internationalized domain name validation in Firewall Policies and Network Lists.",
+          "Fixed an issue where adopting UXG gateways running older firmware could fail.",
+          "Fixed an issue where blocked clients connected directly to the gateway could retain network access.",
+          "Fixed an issue where VPN Server users could be listed twice after upgrading to UniFi Network 11.0.",
+          "Fixed an issue where the Port panel in the SFP section could fail to open."
+        ],
+        "Additional information": [
+          "Self-Hosted UniFi Deployments",
+          "For self-hosted deployments, we recommend transitioning to UniFi OS Server, which provides the full UniFi OS Platform experience, including the latest features, improvements, and integrations.",
+          "UniFi Cloud Gateways remain our recommended solution for deployments that do not require self-hosting."
+        ]
+      },
+      "html": "<h2>Overview</h2><p>UniFi Network Application 11.1.61 includes the improvements and bugfixes listed below.</p><h2>Improvements</h2><ul><li><p>Improved Device Template orchestration resiliency.</p></li><li><p>Improved Personal WiFi password support by allowing networks without Network Isolation enabled.</p></li><li><p>Improved database migration resiliency.</p></li><li><p>Improved application stability.</p></li></ul><p></p><h2>Bugfixes</h2><ul><li><p>Fixed inconsistent internationalized domain name validation in Firewall Policies and Network Lists.</p></li><li><p>Fixed an issue where adopting UXG gateways running older firmware could fail.</p></li><li><p>Fixed an issue where blocked clients connected directly to the gateway could retain network access.</p></li><li><p>Fixed an issue where VPN Server users could be listed twice after upgrading to UniFi Network 11.0.</p></li><li><p>Fixed an issue where the Port panel in the SFP section could fail to open.</p></li></ul><p></p><h2>Additional information</h2><p></p><p></p><p>&nbsp;</p><p><strong>Self-Hosted UniFi Deployments</strong></p><p>For self-hosted deployments, we recommend transitioning to <a target=\"_blank\" rel=\"nofollow\" href=\"https://ui.com/download/releases/unifi-os-server\">UniFi OS Server</a>, which provides the full UniFi OS Platform experience, including the latest features, improvements, and integrations.</p><p>UniFi Cloud Gateways remain our recommended solution for deployments that do not require self-hosting.</p>",
+      "zuerst_gesehen": "2026-11-30T16:52:17+00:00",
+      "zuletzt_geaendert": "2026-11-30T16:52:17+00:00"
+    },
     {
       "id": "af400e1f-f926-475d-9aed-dcc5de695b67",
       "kategorie": "network-application",
