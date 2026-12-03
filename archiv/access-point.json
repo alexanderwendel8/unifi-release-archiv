@@ -1,8 +1,45 @@
 {
   "kategorie": "access-point",
   "feed": "https://community.ui.com/rss/releases/x/9fc3b2fa-9e73-449a-924f-470e79884470",
-  "zuletzt_abgerufen": "2026-12-01T23:49:59+00:00",
+  "zuletzt_abgerufen": "2026-12-03T04:58:55+00:00",
   "releases": [
+    {
+      "id": "44e02c8d-6d31-4ea9-9e88-df0195a346c8",
+      "kategorie": "access-point",
+      "version": "8.0.78",
+      "titel": "UniFi Access Point for U7-LR 8.0.78",
+      "link": "https://community.ui.com/releases/UniFi-Access-Point-for-U7-LR-8-0-78/44e02c8d-6d31-4ea9-9e88-df0195a346c8",
+      "veroeffentlicht": "2026-12-02T05:47:16+00:00",
+      "kanal": "release-candidate",
+      "stable_freigaben": [],
+      "abschnitte": {
+        "Improvements": [
+          "Updated regulatory settings for Pakistan.",
+          "Improved reliability of instant configuration changes.",
+          "Improved stability."
+        ],
+        "Bugfixes": [
+          "Fixed incorrect 5 GHz channel reporting on mesh access points after uplink channel changes.",
+          "Fixed access points failing to fall back to wireless meshing after the Ethernet data port was disabled.",
+          "Fixed channel width dropping to 20 MHz instead of 80 MHz after repeated DFS radar events.",
+          "Fixed WPA2/WPA3-Enterprise client connectivity issues when Fast Roaming and Dynamic VLANs were enabled.",
+          "Fixed regulatory settings not being applied correctly to disabled radios.",
+          "Fixed multicast traffic statistics occasionally showing zero.",
+          "Fixed missing multicast traffic percentages in airtime statistics."
+        ],
+        "Additional information": [
+          "Update your devices by changing the Device Firmware Release Channel in the UniFi Network application to Release Candidate.",
+          "If you wish to go back to the Official release after the upgrade, change the release channel back to Official.",
+          "If you encounter any issues with this release, please provide us with some details on your setup and include the below information:",
+          "AP model(s)",
+          "Previous AP release version",
+          "UniFi Network application version"
+        ]
+      },
+      "html": "<h2>Improvements</h2><ul><li><p>Updated regulatory settings for Pakistan.</p></li><li><p>Improved reliability of instant configuration changes.</p></li><li><p>Improved stability.</p></li></ul><p></p><h2>Bugfixes</h2><ul><li><p>Fixed incorrect 5 GHz channel reporting on mesh access points after uplink channel changes.</p></li><li><p>Fixed access points failing to fall back to wireless meshing after the Ethernet data port was disabled.</p></li><li><p>Fixed channel width dropping to 20 MHz instead of 80 MHz after repeated DFS radar events.</p></li><li><p>Fixed WPA2/WPA3-Enterprise client connectivity issues when Fast Roaming and Dynamic VLANs were enabled.</p></li><li><p>Fixed regulatory settings not being applied correctly to disabled radios.</p></li><li><p>Fixed multicast traffic statistics occasionally showing zero.</p></li><li><p>Fixed missing multicast traffic percentages in airtime statistics.</p></li></ul><p></p><h2>Additional information</h2><p>Update your devices by changing the&nbsp;<strong>Device Firmware Release Channel</strong>&nbsp;in the UniFi Network application to<strong>&nbsp;Release Candidate</strong>.</p><ul><li><p><em>If you wish to go back to the Official release after the upgrade, change the release channel back to&nbsp;</em><strong><em>Official</em></strong><em>.</em></p></li></ul><p>If you encounter any issues with this release, please provide us with some details on your setup and include the below information:</p><ul><li><p>AP model(s)</p></li><li><p>Previous AP release version</p></li><li><p>UniFi Network application version</p></li></ul><p></p>",
+      "zuerst_gesehen": "2026-12-03T04:58:55+00:00",
+      "zuletzt_geaendert": "2026-12-03T04:58:55+00:00"
+    },
     {
       "id": "2e9b1243-f6ec-4287-ab47-5f6046d44e9e",
       "kategorie": "access-point",

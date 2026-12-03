@@ -1,8 +1,43 @@
 {
   "kategorie": "unifi-os-server",
   "feed": "https://community.ui.com/rss/releases/x/76650b06-fc47-4892-9c12-25c64c39f842",
-  "zuletzt_abgerufen": "2026-12-01T23:49:59+00:00",
+  "zuletzt_abgerufen": "2026-12-03T04:58:55+00:00",
   "releases": [
+    {
+      "id": "bbfe83c6-3b22-457c-98bb-80ae2520926d",
+      "kategorie": "unifi-os-server",
+      "version": "6.0.24",
+      "titel": "UniFi OS Server 6.0.24",
+      "link": "https://community.ui.com/releases/UniFi-OS-Server-6-0-24/bbfe83c6-3b22-457c-98bb-80ae2520926d",
+      "veroeffentlicht": "2026-12-02T18:34:02+00:00",
+      "kanal": "unbekannt",
+      "stable_freigaben": [],
+      "abschnitte": {
+        "Overview": [
+          "Bundled",
+          "UniFi Network 10.6.109",
+          "Identity Sync Service 1.8.8"
+        ],
+        "Improvements": [
+          "Updated OpenJDK to 25.0.5.1.0+2-0, addressing CVE-2026-114938.",
+          "Updated nginx to 1.30.7, addressing CVE-2026-123007, CVE-2026-123633, CVE-2026-125283, CVE-2026-121810, CVE-2026-123634, CVE-2026-113425, CVE-2026-120967, CVE-2026-123640, and CVE-2026-118899."
+        ],
+        "Bugfixes": [
+          "Fixed an issue where a pending Windows restart could prevent UniFi OS Server from starting even when WSL was operational.",
+          "Fixed an issue where WSL installation could be repeatedly attempted on unsupported Windows versions.",
+          "Fixed an issue where device discovery could fail on Windows hosts with missing firewall rules.",
+          "Fixed an issue where device discovery could stop after the discovery agent exited unexpectedly.",
+          "Fixed Windows device discovery broadcast scan errors and excessive discovery log growth.",
+          "Fixed an issue where Windows network interface queries could hang or repeatedly launch system processes.",
+          "Fixed an issue where device discovery could accept unusable IP addresses in discovery responses.",
+          "Fixed an issue where Linux updates and forced reinstallations could leave unused container images behind.",
+          "Fixed a loading screen issue in packaged desktop applications."
+        ]
+      },
+      "html": "<h2>Overview</h2><p></p><p></p><p><strong>Bundled</strong></p><ul><li><p>UniFi Network <a target=\"_blank\" rel=\"nofollow\" href=\"https://community.ui.com/releases/r/network/10.6.109\">10.6.109</a></p></li><li><p>Identity Sync Service <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://community.ui.com/releases/r/identity-sync/1.8.8\">1.8.8</a></p></li></ul><p></p><h2>Improvements</h2><ul><li><p>Updated OpenJDK to 25.0.5.1.0+2-0, addressing CVE-2026-114938.</p></li><li><p>Updated nginx to 1.30.7, addressing CVE-2026-123007, CVE-2026-123633, CVE-2026-125283, CVE-2026-121810, CVE-2026-123634, CVE-2026-113425, CVE-2026-120967, CVE-2026-123640, and CVE-2026-118899.</p></li></ul><p></p><h2>Bugfixes</h2><ul><li><p>Fixed an issue where a pending Windows restart could prevent UniFi OS Server from starting even when WSL was operational.</p></li><li><p>Fixed an issue where WSL installation could be repeatedly attempted on unsupported Windows versions.</p></li><li><p>Fixed an issue where device discovery could fail on Windows hosts with missing firewall rules.</p></li><li><p>Fixed an issue where device discovery could stop after the discovery agent exited unexpectedly.</p></li><li><p>Fixed Windows device discovery broadcast scan errors and excessive discovery log growth.</p></li><li><p>Fixed an issue where Windows network interface queries could hang or repeatedly launch system processes.</p></li><li><p>Fixed an issue where device discovery could accept unusable IP addresses in discovery responses.</p></li><li><p>Fixed an issue where Linux updates and forced reinstallations could leave unused container images behind.</p></li><li><p>Fixed a loading screen issue in packaged desktop applications.</p></li></ul><p></p>",
+      "zuerst_gesehen": "2026-12-03T04:58:55+00:00",
+      "zuletzt_geaendert": "2026-12-03T04:58:55+00:00"
+    },
     {
       "id": "93888caf-da53-4444-9648-4a34d7d1375a",
       "kategorie": "unifi-os-server",

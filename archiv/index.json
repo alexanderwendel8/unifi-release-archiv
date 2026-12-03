@@ -9,8 +9,8 @@
     {
       "kategorie": "access-point",
       "datei": "access-point.json",
-      "anzahl": 21,
-      "neuestes": "2026-12-01T21:03:02+00:00"
+      "anzahl": 22,
+      "neuestes": "2026-12-02T05:47:16+00:00"
     },
     {
       "kategorie": "network-application",
@@ -21,8 +21,8 @@
     {
       "kategorie": "protect-application",
       "datei": "protect-application.json",
-      "anzahl": 20,
-      "neuestes": "2026-11-02T15:41:29+00:00"
+      "anzahl": 21,
+      "neuestes": "2026-12-02T15:24:33+00:00"
     },
     {
       "kategorie": "security-advisories",
@@ -39,14 +39,14 @@
     {
       "kategorie": "unifi-os-dream-machines",
       "datei": "unifi-os-dream-machines.json",
-      "anzahl": 20,
-      "neuestes": "2026-11-24T15:02:23+00:00"
+      "anzahl": 21,
+      "neuestes": "2026-12-02T10:25:35+00:00"
     },
     {
       "kategorie": "unifi-os-server",
       "datei": "unifi-os-server.json",
-      "anzahl": 10,
-      "neuestes": "2026-11-17T16:10:24+00:00"
+      "anzahl": 11,
+      "neuestes": "2026-12-02T18:34:02+00:00"
     }
   ]
 }
