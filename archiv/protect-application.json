@@ -1,8 +1,39 @@
 {
   "kategorie": "protect-application",
   "feed": "https://community.ui.com/rss/releases/x/aada5f38-35d4-4525-9235-b14bd320e4d0",
-  "zuletzt_abgerufen": "2026-12-03T04:58:55+00:00",
+  "zuletzt_abgerufen": "2026-12-04T05:55:33+00:00",
   "releases": [
+    {
+      "id": "1ddcd89e-4ac4-4de9-a224-574532cad2ab",
+      "kategorie": "protect-application",
+      "version": "7.4.114",
+      "titel": "UniFi Protect Application 7.4.114",
+      "link": "https://community.ui.com/releases/UniFi-Protect-Application-7-4-114/1ddcd89e-4ac4-4de9-a224-574532cad2ab",
+      "veroeffentlicht": "2026-12-03T15:29:28+00:00",
+      "kanal": "unbekannt",
+      "stable_freigaben": [],
+      "abschnitte": {
+        "Overview": [
+          "UniFi Protect 7.4.114 introduces the following improvement and bugfixes."
+        ],
+        "Improvements": [
+          "Added support for viewing and resolving critical events from the Dashboard."
+        ],
+        "Bugfixes": [
+          "Fixed an issue where Person and Vehicle Idle Time and Speed automations using mph failed to trigger.",
+          "Fixed an issue where some third-party cameras could lose their low-quality streams.",
+          "Fixed an issue where camera video compression settings could change unexpectedly after reconnecting."
+        ],
+        "Additional information": [
+          "All users will be moved to Global Automations (formerly Global Alarm Manager) after updating to UniFi Protect 7.4 and UniFi OS 6.1. The option to switch back to Local Automations will no longer be available.",
+          "UniFi Protect 7.4 will be the last version to support stacking. Unstacking will be required to update to the upcoming UniFi Protect 8.0. More information here: https://help.ui.com/hc/en-us/articles/14881658961303-UNVR-Stacking",
+          "The detection confidence verification has been removed."
+        ]
+      },
+      "html": "<h2>Overview</h2><p>UniFi&nbsp;Protect&nbsp;7.4.114 introduces the following improvement and bugfixes. </p><h2>Improvements</h2><ul><li><p>Added support for viewing and resolving critical events from the Dashboard.</p></li></ul><p></p><h2>Bugfixes</h2><ul><li><p>Fixed an issue where Person and Vehicle Idle Time and Speed automations using mph failed to trigger.</p></li><li><p>Fixed an issue where some third-party cameras could lose their low-quality streams.</p></li><li><p>Fixed an issue where camera video compression settings could change unexpectedly after reconnecting.</p></li></ul><p></p><h2>Additional information</h2><ul><li><p>All users will be moved to Global Automations (formerly Global Alarm Manager) after updating to UniFi Protect 7.4 and UniFi OS 6.1. The option to switch back to Local Automations will no longer be available.</p></li><li><p>UniFi Protect 7.4 will be the last version to support stacking. Unstacking will be required to update to the upcoming UniFi Protect 8.0. More information here: <a target=\"_blank\" rel=\"nofollow\" href=\"https://help.ui.com/hc/en-us/articles/14881658961303-UNVR-Stacking\">https://help.ui.com/hc/en-us/articles/14881658961303-UNVR-Stacking</a></p></li><li><p>The detection confidence verification has been removed.</p></li></ul><p></p>",
+      "zuerst_gesehen": "2026-12-04T05:55:33+00:00",
+      "zuletzt_geaendert": "2026-12-04T05:55:33+00:00"
+    },
     {
       "id": "e65b9786-94a5-4a09-b679-595495f11987",
       "kategorie": "protect-application",
