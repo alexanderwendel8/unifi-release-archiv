@@ -1,7 +1,7 @@
 {
   "kategorie": "protect-application",
   "feed": "https://community.ui.com/rss/releases/x/aada5f38-35d4-4525-9235-b14bd320e4d0",
-  "zuletzt_abgerufen": "2026-12-04T05:55:33+00:00",
+  "zuletzt_abgerufen": "2026-12-05T14:19:15+00:00",
   "releases": [
     {
       "id": "1ddcd89e-4ac4-4de9-a224-574532cad2ab",
@@ -14,13 +14,55 @@
       "stable_freigaben": [],
       "abschnitte": {
         "Overview": [
-          "UniFi Protect 7.4.114 introduces the following improvement and bugfixes."
+          "UniFi Protect 7.4.114 introduces Alarm Security, combining customizable alarm triggers and actions, flexible arming, and 24/7 professional alarm monitoring."
         ],
         "Improvements": [
-          "Added support for viewing and resolving critical events from the Dashboard."
+          "Added Alarm Security for centralized management of security profiles, arming controls, and alarm responses (requires UniFi OS 6.1):",
+          "Arm and disarm multiple security profiles independently.",
+          "Configure PIN protection and entry/exit delays.",
+          "Configure sensor and camera triggers with support for bypass conditions.",
+          "Activate sirens, send notifications, and execute webhooks.",
+          "Integrate with Noonlight (US only) or compatible security providers using SIA DC-09.",
+          "Added support for viewing and resolving critical events in System Log and Dashboard.",
+          "Added an option to link Find Anything identities with UniFi users.",
+          "Added live camera previews to the Find Anything device list.",
+          "Added idle time triggers for USL Entry to detect doors left open for too long.",
+          "Added support for entering exact values when configuring sensor Safe Zones.",
+          "Added a warning when USL Motion is not configured correctly.",
+          "Improved Active Sessions with connection type, device details, and session activity.",
+          "Improved Dashboard Time Machine performance.",
+          "Improved the new case creation flow in Case Manager.",
+          "Improved device side panel layouts and controls for a consistent experience."
         ],
         "Bugfixes": [
           "Fixed an issue where Person and Vehicle Idle Time and Speed automations using mph failed to trigger.",
+          "Fixed an issue where Continuous Off-Site Archiving could cause excessive memory usage and unexpected Protect restarts.",
+          "Fixed an issue where Alarm Hub events could fail to trigger recording.",
+          "Fixed an issue preventing automations from being reset.",
+          "Fixed an issue where doorbell rings, notifications, and chimes did not work on consoles without recording storage.",
+          "Fixed an issue where repeated adoption attempts could prevent SuperLink devices from being adopted successfully.",
+          "Fixed an issue where clearing tamper alerts on SuperLink sensors could fail.",
+          "Fixed an issue where the siren countdown could reset after a browser refresh.",
+          "Fixed an issue where pending archives were not uploaded after reauthorizing an Off-Site Archiving destination.",
+          "Fixed issues with saving Off-Site Archiving settings and retaining configured storage limits.",
+          "Fixed an issue where video playback did not work in Safari when connecting to Protect locally.",
+          "Fixed an issue where Live View could fail to load using AV1 encoding.",
+          "Fixed an issue where Live View could unnecessarily switch to a remote connection when a local connection was available.",
+          "Fixed an issue where third-party cameras could lose audio after reconnecting.",
+          "Fixed an issue where Playback snapshots could be saved in low quality despite selecting high quality.",
+          "Fixed an issue where the Playback timeline could jump to an incorrect timestamp when navigating recordings.",
+          "Fixed an issue where dewarped video downloads could fail.",
+          "Fixed an issue where Secure RTSPS Output quality selections could reset unexpectedly.",
+          "Fixed an issue where event thumbnails could be missing for third-party cameras in some cases.",
+          "Fixed an issue where PPE violation notifications could open incomplete video clips.",
+          "Fixed an issue where camera HDR settings could revert to Auto after updates.",
+          "Fixed an issue where camera timestamp overlays did not follow the console's time format.",
+          "Fixed an issue where Custom Schedule could become deselected in Recording Manager after saving settings for multiple cameras.",
+          "Fixed an issue where editing device tags could fail when they included unadopted devices.",
+          "Fixed an issue where multi-sensor cameras could incorrectly appear offline during a restart.",
+          "Fixed an issue where unsupported Shutter Exposure settings were displayed for third-party cameras paired with AI Port.",
+          "Fixed an issue where sorting did not work correctly across System Log columns.",
+          "Fixed an issue where long usernames could overflow the System Log details panel.",
           "Fixed an issue where some third-party cameras could lose their low-quality streams.",
           "Fixed an issue where camera video compression settings could change unexpectedly after reconnecting."
         ],
@@ -30,9 +72,9 @@
           "The detection confidence verification has been removed."
         ]
       },
-      "html": "<h2>Overview</h2><p>UniFi&nbsp;Protect&nbsp;7.4.114 introduces the following improvement and bugfixes. </p><h2>Improvements</h2><ul><li><p>Added support for viewing and resolving critical events from the Dashboard.</p></li></ul><p></p><h2>Bugfixes</h2><ul><li><p>Fixed an issue where Person and Vehicle Idle Time and Speed automations using mph failed to trigger.</p></li><li><p>Fixed an issue where some third-party cameras could lose their low-quality streams.</p></li><li><p>Fixed an issue where camera video compression settings could change unexpectedly after reconnecting.</p></li></ul><p></p><h2>Additional information</h2><ul><li><p>All users will be moved to Global Automations (formerly Global Alarm Manager) after updating to UniFi Protect 7.4 and UniFi OS 6.1. The option to switch back to Local Automations will no longer be available.</p></li><li><p>UniFi Protect 7.4 will be the last version to support stacking. Unstacking will be required to update to the upcoming UniFi Protect 8.0. More information here: <a target=\"_blank\" rel=\"nofollow\" href=\"https://help.ui.com/hc/en-us/articles/14881658961303-UNVR-Stacking\">https://help.ui.com/hc/en-us/articles/14881658961303-UNVR-Stacking</a></p></li><li><p>The detection confidence verification has been removed.</p></li></ul><p></p>",
+      "html": "<h2>Overview</h2><p>UniFi&nbsp;Protect&nbsp;7.4.114 introduces Alarm Security, combining customizable alarm triggers and actions, flexible arming, and 24/7 professional alarm monitoring.</p><h2>Improvements</h2><ul><li><p>Added Alarm Security for centralized management of security profiles, arming controls, and alarm responses (requires UniFi OS 6.1):</p><ul><li><p>Arm and disarm multiple security profiles independently.</p></li><li><p>Configure PIN protection and entry/exit delays.</p></li><li><p>Configure sensor and camera triggers with support for bypass conditions.</p></li><li><p>Activate sirens, send notifications, and execute webhooks.</p></li><li><p>Integrate with Noonlight (US only) or compatible security providers using SIA DC-09.</p></li></ul></li><li><p>Added support for viewing and resolving critical events in System Log and Dashboard.</p></li><li><p>Added an option to link Find Anything identities with UniFi users.</p></li><li><p>Added live camera previews to the Find Anything device list.</p></li><li><p>Added idle time triggers for USL Entry to detect doors left open for too long.</p></li><li><p>Added support for entering exact values when configuring sensor Safe Zones.</p></li><li><p>Added a warning when USL Motion is not configured correctly.</p></li><li><p>Improved Active Sessions with connection type, device details, and session activity.</p></li><li><p>Improved Dashboard Time Machine performance.</p></li><li><p>Improved the new case creation flow in Case Manager.</p></li><li><p>Improved device side panel layouts and controls for a consistent experience.</p></li></ul><p></p><h2>Bugfixes</h2><ul><li><p>Fixed an issue where Person and Vehicle Idle Time and Speed automations using mph failed to trigger.</p></li><li><p>Fixed an issue where Continuous Off-Site Archiving could cause excessive memory usage and unexpected Protect restarts.</p></li><li><p>Fixed an issue where Alarm Hub events could fail to trigger recording.</p></li><li><p>Fixed an issue preventing automations from being reset.</p></li><li><p>Fixed an issue where doorbell rings, notifications, and chimes did not work on consoles without recording storage.</p></li><li><p>Fixed an issue where repeated adoption attempts could prevent SuperLink devices from being adopted successfully.</p></li><li><p>Fixed an issue where clearing tamper alerts on SuperLink sensors could fail.</p></li><li><p>Fixed an issue where the siren countdown could reset after a browser refresh.</p></li><li><p>Fixed an issue where pending archives were not uploaded after reauthorizing an Off-Site Archiving destination.</p></li><li><p>Fixed issues with saving Off-Site Archiving settings and retaining configured storage limits.</p></li><li><p>Fixed an issue where video playback did not work in Safari when connecting to Protect locally.</p></li><li><p>Fixed an issue where Live View could fail to load using AV1 encoding.</p></li><li><p>Fixed an issue where Live View could unnecessarily switch to a remote connection when a local connection was available.</p></li><li><p>Fixed an issue where third-party cameras could lose audio after reconnecting.</p></li><li><p>Fixed an issue where Playback snapshots could be saved in low quality despite selecting high quality.</p></li><li><p>Fixed an issue where the Playback timeline could jump to an incorrect timestamp when navigating recordings.</p></li><li><p>Fixed an issue where dewarped video downloads could fail.</p></li><li><p>Fixed an issue where Secure RTSPS Output quality selections could reset unexpectedly.</p></li><li><p>Fixed an issue where event thumbnails could be missing for third-party cameras in some cases.</p></li><li><p>Fixed an issue where PPE violation notifications could open incomplete video clips.</p></li><li><p>Fixed an issue where camera HDR settings could revert to Auto after updates.</p></li><li><p>Fixed an issue where camera timestamp overlays did not follow the console's time format.</p></li><li><p>Fixed an issue where Custom Schedule could become deselected in Recording Manager after saving settings for multiple cameras.</p></li><li><p>Fixed an issue where editing device tags could fail when they included unadopted devices.</p></li><li><p>Fixed an issue where multi-sensor cameras could incorrectly appear offline during a restart.</p></li><li><p>Fixed an issue where unsupported Shutter Exposure settings were displayed for third-party cameras paired with AI Port.</p></li><li><p>Fixed an issue where sorting did not work correctly across System Log columns.</p></li><li><p>Fixed an issue where long usernames could overflow the System Log details panel.</p></li><li><p>Fixed an issue where some third-party cameras could lose their low-quality streams.</p></li><li><p>Fixed an issue where camera video compression settings could change unexpectedly after reconnecting.</p></li></ul><p></p><h2>Additional information</h2><ul><li><p>All users will be moved to Global Automations (formerly Global Alarm Manager) after updating to UniFi Protect 7.4 and UniFi OS 6.1. The option to switch back to Local Automations will no longer be available.</p></li><li><p>UniFi Protect 7.4 will be the last version to support stacking. Unstacking will be required to update to the upcoming UniFi Protect 8.0. More information here: <a target=\"_blank\" rel=\"nofollow\" href=\"https://help.ui.com/hc/en-us/articles/14881658961303-UNVR-Stacking\">https://help.ui.com/hc/en-us/articles/14881658961303-UNVR-Stacking</a></p></li><li><p>The detection confidence verification has been removed.</p></li></ul><p></p>",
       "zuerst_gesehen": "2026-12-04T05:55:33+00:00",
-      "zuletzt_geaendert": "2026-12-04T05:55:33+00:00"
+      "zuletzt_geaendert": "2026-12-05T14:19:15+00:00"
     },
     {
       "id": "e65b9786-94a5-4a09-b679-595495f11987",

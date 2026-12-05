@@ -1,8 +1,57 @@
 {
   "kategorie": "access-point",
   "feed": "https://community.ui.com/rss/releases/x/9fc3b2fa-9e73-449a-924f-470e79884470",
-  "zuletzt_abgerufen": "2026-12-04T05:55:33+00:00",
+  "zuletzt_abgerufen": "2026-12-05T14:19:15+00:00",
   "releases": [
+    {
+      "id": "9967da03-5b05-490a-a72c-5938be4f06cc",
+      "kategorie": "access-point",
+      "version": "6.7.62",
+      "titel": "UniFi Access Point for U6-LR, U6-Lite, U6+ & more 6.7.62",
+      "link": "https://community.ui.com/releases/UniFi-Access-Point-for-U6-LR-U6-Lite-U6-and-more-6-7-62/9967da03-5b05-490a-a72c-5938be4f06cc",
+      "veroeffentlicht": "2026-12-05T09:03:20+00:00",
+      "kanal": "release-candidate",
+      "stable_freigaben": [],
+      "abschnitte": {
+        "Overview": [
+          "This release is only for these models:",
+          "U6-LR/U6-Lite/U6+",
+          "UAP-nanoHD/FlexHD/BeaconHD/IW-HD"
+        ],
+        "Improvements": [
+          "Updated regulatory settings for Pakistan.",
+          "Improved WPA PMKID caching for faster client reconnections.",
+          "Improved stability."
+        ],
+        "Bugfixes": [
+          "Fixed WPA3 clients failing to roam to U6+ access points when Fast Roaming was enabled.",
+          "Fixed Minimum Data Rate settings not being applied correctly to individual WiFi networks.",
+          "Fixed Minimum Data Rate information missing from WiFi beacons.",
+          "Fixed incorrect transmit power when set to Low.",
+          "Fixed incorrect basic rate flags on 2.4 GHz.",
+          "Fixed power-saving clients occasionally missing buffered traffic.",
+          "Fixed regulatory settings not being applied correctly to disabled radios.",
+          "Fixed incorrect 5 GHz channel reporting on mesh access points after uplink channel changes.",
+          "Fixed incorrect multicast and broadcast traffic statistics on mesh uplinks.",
+          "Fixed channel width dropping to 20 MHz after repeated DFS radar events.",
+          "Fixed incorrect 2.4 GHz channel utilization reporting.",
+          "Fixed missing multicast traffic percentages in Airtime statistics.",
+          "Fixed client association issues caused by OWE requests on non-OWE WiFi networks."
+        ],
+        "Additional information": [
+          "Update your devices by changing the Device Firmware Release Channel in the UniFi Network application to Release Candidate.",
+          "If you wish to go back to the Official release after the upgrade, change the release channel back to Official.",
+          "----",
+          "If you encounter any issues with this release, please provide us with some details on your setup and include the below information:",
+          "AP model(s)",
+          "Previous AP release version",
+          "UniFi Network application version"
+        ]
+      },
+      "html": "<h2>Overview</h2><p>This release is only for these models:</p><ul><li><p>U6-LR/U6-Lite/U6+</p></li><li><p>UAP-nanoHD/FlexHD/BeaconHD/IW-HD</p></li></ul><p></p><h2>Improvements</h2><ul><li><p>Updated regulatory settings for Pakistan.</p></li><li><p>Improved WPA PMKID caching for faster client reconnections.</p></li><li><p>Improved stability.</p></li></ul><p></p><h2>Bugfixes</h2><ul><li><p>Fixed WPA3 clients failing to roam to U6+ access points when Fast Roaming was enabled.</p></li><li><p>Fixed Minimum Data Rate settings not being applied correctly to individual WiFi networks.</p></li><li><p>Fixed Minimum Data Rate information missing from WiFi beacons.</p></li><li><p>Fixed incorrect transmit power when set to Low.</p></li><li><p>Fixed incorrect basic rate flags on 2.4 GHz.</p></li><li><p>Fixed power-saving clients occasionally missing buffered traffic.</p></li><li><p>Fixed regulatory settings not being applied correctly to disabled radios.</p></li><li><p>Fixed incorrect 5 GHz channel reporting on mesh access points after uplink channel changes.</p></li><li><p>Fixed incorrect multicast and broadcast traffic statistics on mesh uplinks.</p></li><li><p>Fixed channel width dropping to 20 MHz after repeated DFS radar events.</p></li><li><p>Fixed incorrect 2.4 GHz channel utilization reporting.</p></li><li><p>Fixed missing multicast traffic percentages in Airtime statistics.</p></li><li><p>Fixed client association issues caused by OWE requests on non-OWE WiFi networks.</p></li></ul><p></p><h2>Additional information</h2><p>Update your devices by changing the&nbsp;<strong>Device Firmware Release Channel</strong>&nbsp;in the UniFi Network application to<strong>&nbsp;Release Candidate</strong>.</p><ul><li><p><em>If you wish to go back to the Official release after the upgrade, change the release channel back to&nbsp;</em><strong><em>Official</em></strong><em>.</em></p></li></ul><p>----</p><p>If you encounter any issues with this release, please provide us with some details on your setup and include the below information:</p><ul><li><p>AP model(s)</p></li><li><p>Previous AP release version</p></li><li><p>UniFi Network application version</p></li></ul><p></p>",
+      "zuerst_gesehen": "2026-12-05T14:19:15+00:00",
+      "zuletzt_geaendert": "2026-12-05T14:19:15+00:00"
+    },
     {
       "id": "44e02c8d-6d31-4ea9-9e88-df0195a346c8",
       "kategorie": "access-point",
