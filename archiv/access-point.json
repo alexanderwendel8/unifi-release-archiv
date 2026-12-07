@@ -1,7 +1,7 @@
 {
   "kategorie": "access-point",
   "feed": "https://community.ui.com/rss/releases/x/9fc3b2fa-9e73-449a-924f-470e79884470",
-  "zuletzt_abgerufen": "2026-12-05T14:19:15+00:00",
+  "zuletzt_abgerufen": "2026-12-07T16:56:51+00:00",
   "releases": [
     {
       "id": "9967da03-5b05-490a-a72c-5938be4f06cc",
@@ -96,7 +96,7 @@
       "titel": "UniFi Access Point & Wireless Bridge 8.8.16",
       "link": "https://community.ui.com/releases/UniFi-Access-Point-and-Wireless-Bridge-8-8-16/2e9b1243-f6ec-4287-ab47-5f6046d44e9e",
       "veroeffentlicht": "2026-12-01T21:03:02+00:00",
-      "kanal": "release-candidate",
+      "kanal": "unbekannt",
       "stable_freigaben": [],
       "abschnitte": {
         "Overview": [
@@ -113,8 +113,6 @@
         "Additional information": [
           "INFO: U7-LR, U6-LR, U6+, U6-Lite models support will be added in upcoming releases.",
           "----",
-          "Update your devices by changing the Device Firmware Release Channel in the UniFi Network application to Release Candidate.",
-          "If you wish to go back to the Official release after the upgrade, change the release channel back to Official.",
           "If you encounter any issues with this release, please provide us with some details on your setup and include the below information:",
           "AP model(s)",
           "Previous AP release version",
@@ -123,9 +121,9 @@
           "AP Support File (as private attachment)"
         ]
       },
-      "html": "<h2>Overview</h2><p>U6 is joining the same software feature track as U7. Going forward, U6 devices will receive the same applicable software features, improvements, and fixes, while hardware-specific capabilities remain dependent on the AP model.</p><h2>Improvements</h2><ul><li><p>Improved stability.</p></li></ul><p></p><h2>Bugfixes</h2><ul><li><p>Fixed delayed WiFi reconnection for clients after power loss, including IoT devices.</p></li><li><p>Fixed mesh access points occasionally switching away from a working uplink.</p></li><li><p>Fixed U6 Mesh Pro not broadcasting WiFi when connected through its secondary Ethernet port.</p></li></ul><p></p><h2>Additional information</h2><p>INFO:&nbsp;<strong>U7-LR, U6-LR, U6+, U6-Lite</strong> models support will be added in upcoming releases.</p><p></p><p>----</p><p>Update your devices by changing the&nbsp;<strong>Device Firmware Release Channel</strong>&nbsp;in the UniFi Network application to<strong> Release Candidate</strong>.</p><ul><li><p><em>If you wish to go back to the Official release after the upgrade, change the release channel back to&nbsp;</em><strong><em>Official</em></strong><em>.</em></p></li></ul><p></p><p>If you encounter any issues with this release, please provide us with some details on your setup and include the below information:</p><ul><li><p>AP model(s)</p></li><li><p>Previous AP release version</p></li><li><p>UniFi Network application version</p></li><li><p>UniFi Console <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://help.ui.com/hc/en-us/articles/360049956374-Getting-Support-Files-and-Logs\">Support File</a> (as private attachment)</p></li><li><p>AP Support File (as private attachment)</p></li></ul><p></p>",
+      "html": "<h2>Overview</h2><p>U6 is joining the same software feature track as U7. Going forward, U6 devices will receive the same applicable software features, improvements, and fixes, while hardware-specific capabilities remain dependent on the AP model.</p><h2>Improvements</h2><ul><li><p>Improved stability.</p></li></ul><p></p><h2>Bugfixes</h2><ul><li><p>Fixed delayed WiFi reconnection for clients after power loss, including IoT devices.</p></li><li><p>Fixed mesh access points occasionally switching away from a working uplink.</p></li><li><p>Fixed U6 Mesh Pro not broadcasting WiFi when connected through its secondary Ethernet port.</p></li></ul><p></p><h2>Additional information</h2><p>INFO:&nbsp;<strong>U7-LR, U6-LR, U6+, U6-Lite</strong> models support will be added in upcoming releases.</p><p></p><p>----</p><p></p><p>If you encounter any issues with this release, please provide us with some details on your setup and include the below information:</p><ul><li><p>AP model(s)</p></li><li><p>Previous AP release version</p></li><li><p>UniFi Network application version</p></li><li><p>UniFi Console <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://help.ui.com/hc/en-us/articles/360049956374-Getting-Support-Files-and-Logs\">Support File</a> (as private attachment)</p></li><li><p>AP Support File (as private attachment)</p></li></ul><p></p>",
       "zuerst_gesehen": "2026-12-01T23:49:59+00:00",
-      "zuletzt_geaendert": "2026-12-01T23:49:59+00:00"
+      "zuletzt_geaendert": "2026-12-07T16:56:51+00:00"
     },
     {
       "id": "10247e29-044d-48b2-9e83-e7c5fb17305a",

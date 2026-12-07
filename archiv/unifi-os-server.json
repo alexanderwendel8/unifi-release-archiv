@@ -1,7 +1,7 @@
 {
   "kategorie": "unifi-os-server",
   "feed": "https://community.ui.com/rss/releases/x/76650b06-fc47-4892-9c12-25c64c39f842",
-  "zuletzt_abgerufen": "2026-12-05T14:19:15+00:00",
+  "zuletzt_abgerufen": "2026-12-07T16:56:51+00:00",
   "releases": [
     {
       "id": "bbfe83c6-3b22-457c-98bb-80ae2520926d",
@@ -19,6 +19,26 @@
           "Identity Sync Service 1.8.8"
         ],
         "Improvements": [
+          "Added configurable backup schedules, multiple backup destinations, local backup management, and an improved restore experience.",
+          "Added a configurable session duration for Remember Me in Local Login.",
+          "Added Console resource reporting to Control Plane settings.",
+          "Added support for internationalized domain names in automatic certificates.",
+          "Added application update guidance when an adopted device requires a newer application version.",
+          "Added a STARTTLS option for custom mail servers.",
+          "Added a manual override for device upgrades, reboots, and resets during critical operations.",
+          "Improved ownership transfers with a clearer pending status.",
+          "Transfers to UI Accounts now complete after the recipient accepts the invitation.",
+          "Improved application installation resiliency.",
+          "Improved system reliability.",
+          "Improved UniFi OS backup restore reliability.",
+          "Improved application update behavior after UniFi OS updates by only updating applications with auto-update enabled.",
+          "Improved Application Rollback resiliency.",
+          "Improved time synchronization resiliency.",
+          "Improved authentication reliability during two-factor challenges.",
+          "Improved device stability.",
+          "Improved storage reliability.",
+          "Upgraded the Debian distribution to Trixie.",
+          "Requires your server to have a working internet connection.",
           "Updated OpenJDK to 25.0.5.1.0+2-0, addressing CVE-2026-114938.",
           "Updated nginx to 1.30.7, addressing CVE-2026-123007, CVE-2026-123633, CVE-2026-125283, CVE-2026-121810, CVE-2026-123634, CVE-2026-113425, CVE-2026-120967, CVE-2026-123640, and CVE-2026-118899."
         ],
@@ -34,9 +54,9 @@
           "Fixed a loading screen issue in packaged desktop applications."
         ]
       },
-      "html": "<h2>Overview</h2><p></p><p></p><p><strong>Bundled</strong></p><ul><li><p>UniFi Network <a target=\"_blank\" rel=\"nofollow\" href=\"https://community.ui.com/releases/r/network/10.6.109\">10.6.109</a></p></li><li><p>Identity Sync Service <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://community.ui.com/releases/r/identity-sync/1.8.8\">1.8.8</a></p></li></ul><p></p><h2>Improvements</h2><ul><li><p>Updated OpenJDK to 25.0.5.1.0+2-0, addressing CVE-2026-114938.</p></li><li><p>Updated nginx to 1.30.7, addressing CVE-2026-123007, CVE-2026-123633, CVE-2026-125283, CVE-2026-121810, CVE-2026-123634, CVE-2026-113425, CVE-2026-120967, CVE-2026-123640, and CVE-2026-118899.</p></li></ul><p></p><h2>Bugfixes</h2><ul><li><p>Fixed an issue where a pending Windows restart could prevent UniFi OS Server from starting even when WSL was operational.</p></li><li><p>Fixed an issue where WSL installation could be repeatedly attempted on unsupported Windows versions.</p></li><li><p>Fixed an issue where device discovery could fail on Windows hosts with missing firewall rules.</p></li><li><p>Fixed an issue where device discovery could stop after the discovery agent exited unexpectedly.</p></li><li><p>Fixed Windows device discovery broadcast scan errors and excessive discovery log growth.</p></li><li><p>Fixed an issue where Windows network interface queries could hang or repeatedly launch system processes.</p></li><li><p>Fixed an issue where device discovery could accept unusable IP addresses in discovery responses.</p></li><li><p>Fixed an issue where Linux updates and forced reinstallations could leave unused container images behind.</p></li><li><p>Fixed a loading screen issue in packaged desktop applications.</p></li></ul><p></p>",
+      "html": "<h2>Overview</h2><p></p><p></p><p><strong>Bundled</strong></p><ul><li><p>UniFi Network <a target=\"_blank\" rel=\"nofollow\" href=\"https://community.ui.com/releases/r/network/10.6.109\">10.6.109</a></p></li><li><p>Identity Sync Service <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://community.ui.com/releases/r/identity-sync/1.8.8\">1.8.8</a></p></li></ul><p></p><h2>Improvements</h2><ul><li><p>Added configurable backup schedules, multiple backup destinations, local backup management, and an improved restore experience.</p></li><li><p>Added a configurable session duration for Remember Me in Local Login.</p></li><li><p>Added Console resource reporting to Control Plane settings.</p></li><li><p>Added support for internationalized domain names in automatic certificates.</p></li><li><p>Added application update guidance when an adopted device requires a newer application version.</p></li><li><p>Added a STARTTLS option for custom mail servers.</p></li><li><p>Added a manual override for device upgrades, reboots, and resets during critical operations.</p></li><li><p>Improved ownership transfers with a clearer pending status.</p><ul><li><p>Transfers to UI Accounts now complete after the recipient accepts the invitation.</p></li></ul></li><li><p>Improved application installation resiliency.</p></li><li><p>Improved system reliability.</p></li><li><p>Improved UniFi OS backup restore reliability.</p></li><li><p>Improved application update behavior after UniFi OS updates by only updating applications with auto-update enabled.</p></li><li><p>Improved Application Rollback resiliency.</p></li><li><p>Improved time synchronization resiliency.</p></li><li><p>Improved authentication reliability during two-factor challenges.</p></li><li><p>Improved device stability.</p></li><li><p>Improved storage reliability.</p></li><li><p>Upgraded the Debian distribution to Trixie.</p><ul><li><p>Requires your server to have a working internet connection.</p></li></ul></li><li><p>Updated OpenJDK to 25.0.5.1.0+2-0, addressing CVE-2026-114938.</p></li><li><p>Updated nginx to 1.30.7, addressing CVE-2026-123007, CVE-2026-123633, CVE-2026-125283, CVE-2026-121810, CVE-2026-123634, CVE-2026-113425, CVE-2026-120967, CVE-2026-123640, and CVE-2026-118899.</p></li></ul><p></p><h2>Bugfixes</h2><ul><li><p>Fixed an issue where a pending Windows restart could prevent UniFi OS Server from starting even when WSL was operational.</p></li><li><p>Fixed an issue where WSL installation could be repeatedly attempted on unsupported Windows versions.</p></li><li><p>Fixed an issue where device discovery could fail on Windows hosts with missing firewall rules.</p></li><li><p>Fixed an issue where device discovery could stop after the discovery agent exited unexpectedly.</p></li><li><p>Fixed Windows device discovery broadcast scan errors and excessive discovery log growth.</p></li><li><p>Fixed an issue where Windows network interface queries could hang or repeatedly launch system processes.</p></li><li><p>Fixed an issue where device discovery could accept unusable IP addresses in discovery responses.</p></li><li><p>Fixed an issue where Linux updates and forced reinstallations could leave unused container images behind.</p></li><li><p>Fixed a loading screen issue in packaged desktop applications.</p></li></ul><p></p>",
       "zuerst_gesehen": "2026-12-03T04:58:55+00:00",
-      "zuletzt_geaendert": "2026-12-03T04:58:55+00:00"
+      "zuletzt_geaendert": "2026-12-07T16:56:51+00:00"
     },
     {
       "id": "93888caf-da53-4444-9648-4a34d7d1375a",
