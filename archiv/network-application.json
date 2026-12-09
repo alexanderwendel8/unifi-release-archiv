@@ -1,8 +1,41 @@
 {
   "kategorie": "network-application",
   "feed": "https://community.ui.com/rss/releases/x/e6712595-81bb-4829-8e42-9e2630fabcfe",
-  "zuletzt_abgerufen": "2026-12-07T16:56:51+00:00",
+  "zuletzt_abgerufen": "2026-12-09T18:55:41+00:00",
   "releases": [
+    {
+      "id": "d043fc83-2a42-47f4-ad40-28c72c620923",
+      "kategorie": "network-application",
+      "version": "11.1.65",
+      "titel": "UniFi Network Application 11.1.65",
+      "link": "https://community.ui.com/releases/UniFi-Network-Application-11-1-65/d043fc83-2a42-47f4-ad40-28c72c620923",
+      "veroeffentlicht": "2026-12-09T13:02:48+00:00",
+      "kanal": "unbekannt",
+      "stable_freigaben": [],
+      "abschnitte": {
+        "Overview": [
+          "UniFi Network Application 11.1.65 includes the improvements and bugfixes listed below."
+        ],
+        "Improvements": [
+          "Improved backup and restore reliability."
+        ],
+        "Bugfixes": [
+          "Fixed several issues that could cause upgrades to UniFi Network 11 to fail.",
+          "Fixed an issue where UniFi Network could fail to start after a clean installation or factory reset.",
+          "Fixed an issue where the console could incorrectly report a degraded system state.",
+          "Fixed an issue where Firewall Policies could be lost when migrating to Zone-Based Firewall.",
+          "Fixed an issue where Traffic Flows could be delayed by several hours."
+        ],
+        "Additional information": [
+          "Self-Hosted UniFi Deployments",
+          "For self-hosted deployments, we recommend transitioning to UniFi OS Server, which provides the full UniFi OS Platform experience, including the latest features, improvements, and integrations.",
+          "UniFi Cloud Gateways remain our recommended solution for deployments that do not require self-hosting."
+        ]
+      },
+      "html": "<h2>Overview</h2><p>UniFi Network Application 11.1.65 includes the improvements and bugfixes listed below.</p><h2>Improvements</h2><ul><li><p>Improved backup and restore reliability.</p></li></ul><p></p><h2>Bugfixes</h2><ul><li><p>Fixed several issues that could cause upgrades to UniFi Network 11 to fail.</p></li><li><p>Fixed an issue where UniFi Network could fail to start after a clean installation or factory reset.</p></li><li><p>Fixed an issue where the console could incorrectly report a degraded system state.</p></li><li><p>Fixed an issue where Firewall Policies could be lost when migrating to Zone-Based Firewall.</p></li><li><p>Fixed an issue where Traffic Flows could be delayed by several hours.</p></li></ul><p></p><h2>Additional information</h2><p></p><p></p><p>&nbsp;</p><p><strong>Self-Hosted UniFi Deployments</strong></p><p>For self-hosted deployments, we recommend transitioning to <a target=\"_blank\" rel=\"nofollow\" href=\"https://ui.com/download/releases/unifi-os-server\">UniFi OS Server</a>, which provides the full UniFi OS Platform experience, including the latest features, improvements, and integrations.</p><p>UniFi Cloud Gateways remain our recommended solution for deployments that do not require self-hosting.</p>",
+      "zuerst_gesehen": "2026-12-09T18:55:41+00:00",
+      "zuletzt_geaendert": "2026-12-09T18:55:41+00:00"
+    },
     {
       "id": "d5c47b21-996c-4386-bee9-18643d92b2e7",
       "kategorie": "network-application",
