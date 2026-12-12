@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>UniFi Release-Archiv</title>
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#0057d9">
 <style>
 :root {
   --bg: #f6f7f9; --card: #fff; --text: #1b1f24; --muted: #5f6b7a; --line: #e2e6eb;
@@ -26,7 +29,9 @@ body { margin: 0; background: var(--bg); color: var(--text);
   font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
 header, main { max-width: 980px; margin: 0 auto; padding: 0 16px; }
 header { padding-top: 24px; }
-h1 { font-size: 1.5rem; margin: 0 0 4px; }
+.brand { display: flex; align-items: center; gap: 12px; margin-bottom: 4px; }
+.brand img { width: 40px; height: 40px; flex: none; }
+h1 { font-size: 1.5rem; margin: 0; }
 .sub { color: var(--muted); margin: 0 0 16px; font-size: .9rem; }
 .controls { display: grid; gap: 8px; grid-template-columns: 1fr auto auto; margin-bottom: 12px; }
 @media (max-width: 640px) { .controls { grid-template-columns: 1fr 1fr; } .controls input { grid-column: 1 / -1; } }
@@ -73,7 +78,7 @@ footer { max-width: 980px; margin: 0 auto; padding: 0 16px 32px; color: var(--mu
 </head>
 <body>
 <header>
-  <h1>UniFi Release-Archiv</h1>
+  <div class="brand"><img src="logo.svg" alt=""><h1>UniFi Release-Archiv</h1></div>
   <p class="sub" id="sub">Lade Archiv …</p>
   <div class="controls">
     <input id="q" type="search" placeholder="Modell oder Text suchen, z. B. UDB-Switch" aria-label="Suche">
