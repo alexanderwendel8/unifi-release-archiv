@@ -1,8 +1,35 @@
 {
   "kategorie": "protect-application",
   "feed": "https://community.ui.com/rss/releases/x/aada5f38-35d4-4525-9235-b14bd320e4d0",
-  "zuletzt_abgerufen": "2026-12-10T20:51:05+00:00",
+  "zuletzt_abgerufen": "2026-12-14T22:31:25+00:00",
   "releases": [
+    {
+      "id": "c186c61c-dae9-4138-979a-6cccc883de78",
+      "kategorie": "protect-application",
+      "version": "7.4.118",
+      "titel": "UniFi Protect Application 7.4.118",
+      "link": "https://community.ui.com/releases/UniFi-Protect-Application-7-4-118/c186c61c-dae9-4138-979a-6cccc883de78",
+      "veroeffentlicht": "2026-12-14T09:17:54+00:00",
+      "kanal": "unbekannt",
+      "stable_freigaben": [],
+      "abschnitte": {
+        "Overview": [
+          "UniFi Protect 7.4.118 introduces following improvement and bugfixes."
+        ],
+        "Improvements": [
+          "Added support for selecting glass break and motion triggers independently for Glass Break sensors in Alarm Security profiles."
+        ],
+        "Bugfixes": [
+          "Fixed an issue where G2 cameras could fail to generate motion events.",
+          "Fixed an issue where an error page could briefly appear when navigating to Automations.",
+          "Fixed an issue where custom doorbell messages could not be saved in the Protect mobile app in some cases.",
+          "Fixed an issue where cameras could fail to restore from a backup after reformatting the SSD."
+        ]
+      },
+      "html": "<h2>Overview</h2><p>UniFi&nbsp;Protect&nbsp;7.4.118 introduces following improvement and bugfixes.</p><h2>Improvements</h2><ul><li><p>Added support for selecting glass break and motion triggers independently for Glass Break sensors in Alarm Security profiles.</p></li></ul><p></p><h2>Bugfixes</h2><ul><li><p>Fixed an issue where G2 cameras could fail to generate motion events.</p></li><li><p>Fixed an issue where an error page could briefly appear when navigating to Automations.</p></li><li><p>Fixed an issue where custom doorbell messages could not be saved in the Protect mobile app in some cases.</p></li><li><p>Fixed an issue where cameras could fail to restore from a backup after reformatting the SSD.</p></li></ul><p></p>",
+      "zuerst_gesehen": "2026-12-14T22:31:25+00:00",
+      "zuletzt_geaendert": "2026-12-14T22:31:25+00:00"
+    },
     {
       "id": "1ddcd89e-4ac4-4de9-a224-574532cad2ab",
       "kategorie": "protect-application",
