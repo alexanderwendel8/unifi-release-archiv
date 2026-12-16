@@ -1,8 +1,43 @@
 {
   "kategorie": "unifi-os-dream-machines",
   "feed": "https://community.ui.com/rss/releases/x/b0f0a740-021e-4027-a778-ceba983be74b",
-  "zuletzt_abgerufen": "2026-12-14T22:31:25+00:00",
+  "zuletzt_abgerufen": "2026-12-16T01:07:35+00:00",
   "releases": [
+    {
+      "id": "32109c82-ce3c-47b5-baa3-0612ae3cae3d",
+      "kategorie": "unifi-os-dream-machines",
+      "version": "6.1.11",
+      "titel": "UniFi OS - Dream Machines 6.1.11",
+      "link": "https://community.ui.com/releases/UniFi-OS-Dream-Machines-6-1-11/32109c82-ce3c-47b5-baa3-0612ae3cae3d",
+      "veroeffentlicht": "2026-12-15T11:46:20+00:00",
+      "kanal": "unbekannt",
+      "stable_freigaben": [],
+      "abschnitte": {
+        "Overview": [
+          "UniFi OS 6.1.11 includes the improvements and bugfixes below.",
+          "Bundled",
+          "UniFi Network 10.6.109",
+          "Identity Sync Service 1.8.10"
+        ],
+        "Improvements": [
+          "Improved UniFi Protect and UniFi OS update handling by deferring updates while an Alarm Security profile is armed to prevent interruptions to monitoring and alerts.",
+          "Improved Shadow Mode setup and synchronization reliability, including when the standby console is running older firmware.",
+          "Updated glibc to 2.41-12+deb13u6, addressing CVE-2026-84243, CVE-2026-100290, CVE-2026-115819, CVE-2026-121757, CVE-2026-121758, CVE-2026-124024, and CVE-2026-126765.",
+          "Updated D-Bus to 1.16.6-0+deb13u1, addressing CVE-2026-120749, CVE-2026-128886, and CVE-2026-128987.",
+          "Updated OpenSSL to 3.5.10-1~deb13u1, addressing CVE-2026-35190, CVE-2026-84785, CVE-2026-84786, CVE-2026-88822, CVE-2026-88823, CVE-2026-95691, CVE-2026-95692, CVE-2026-107493, CVE-2026-107494, CVE-2026-107496, CVE-2026-121482, and CVE-2026-124709.",
+          "Updated the kernel, addressing CVE-2026-139281."
+        ],
+        "Bugfixes": [
+          "Fixed an issue where automatic firmware updates could fail to install after initial setup.",
+          "Fixed an issue where UniFi Network could not be reverted when Shadow Mode was enabled.",
+          "Fixed an issue where UPnP clients could stop receiving updates after the WAN reconnected.",
+          "Fixed an issue where some custom Dynamic DNS configurations could stop updating after upgrading to UniFi OS 6.1.7."
+        ]
+      },
+      "html": "<h2>Overview</h2><p>UniFi OS 6.1.11 includes the improvements and bugfixes below.</p><p></p><p></p><p><strong>Bundled</strong></p><ul><li><p>UniFi Network <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://community.ui.com/releases/r/network/10.6.109\">10.6.109</a></p></li><li><p>Identity Sync Service <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://community.ui.com/releases/r/identity-sync/1.8.10\">1.8.10</a></p></li></ul><p></p><h2>Improvements</h2><ul><li><p>Improved UniFi Protect and UniFi OS update handling by deferring updates while an Alarm Security profile is armed to prevent interruptions to monitoring and alerts.</p></li><li><p>Improved Shadow Mode setup and synchronization reliability, including when the standby console is running older firmware.</p></li><li><p>Updated glibc to 2.41-12+deb13u6, addressing CVE-2026-84243, CVE-2026-100290, CVE-2026-115819, CVE-2026-121757, CVE-2026-121758, CVE-2026-124024, and CVE-2026-126765.</p></li><li><p>Updated D-Bus to 1.16.6-0+deb13u1, addressing CVE-2026-120749, CVE-2026-128886, and CVE-2026-128987.</p></li><li><p>Updated OpenSSL to 3.5.10-1~deb13u1, addressing CVE-2026-35190, CVE-2026-84785, CVE-2026-84786, CVE-2026-88822, CVE-2026-88823, CVE-2026-95691, CVE-2026-95692, CVE-2026-107493, CVE-2026-107494, CVE-2026-107496, CVE-2026-121482, and CVE-2026-124709.</p></li><li><p>Updated the kernel, addressing CVE-2026-139281.</p></li></ul><p></p><h2>Bugfixes</h2><ul><li><p>Fixed an issue where automatic firmware updates could fail to install after initial setup.</p></li><li><p>Fixed an issue where UniFi Network could not be reverted when Shadow Mode was enabled.</p></li><li><p>Fixed an issue where UPnP clients could stop receiving updates after the WAN reconnected.</p></li><li><p>Fixed an issue where some custom Dynamic DNS configurations could stop updating after upgrading to UniFi OS 6.1.7.</p></li></ul><p></p>",
+      "zuerst_gesehen": "2026-12-16T01:07:35+00:00",
+      "zuletzt_geaendert": "2026-12-16T01:07:35+00:00"
+    },
     {
       "id": "cfe5bb90-9dba-4ae5-a558-dac54cc608b8",
       "kategorie": "unifi-os-dream-machines",

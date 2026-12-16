@@ -1,8 +1,29 @@
 {
   "kategorie": "protect-application",
   "feed": "https://community.ui.com/rss/releases/x/aada5f38-35d4-4525-9235-b14bd320e4d0",
-  "zuletzt_abgerufen": "2026-12-14T22:31:25+00:00",
+  "zuletzt_abgerufen": "2026-12-16T01:07:35+00:00",
   "releases": [
+    {
+      "id": "f294e039-d0e7-45d5-a526-59e59df31844",
+      "kategorie": "protect-application",
+      "version": "7.4.119",
+      "titel": "UniFi Protect Application 7.4.119",
+      "link": "https://community.ui.com/releases/UniFi-Protect-Application-7-4-119/f294e039-d0e7-45d5-a526-59e59df31844",
+      "veroeffentlicht": "2026-12-15T14:44:33+00:00",
+      "kanal": "unbekannt",
+      "stable_freigaben": [],
+      "abschnitte": {
+        "Overview": [
+          "UniFi Protect 7.4.119 introduces the following bugfix."
+        ],
+        "Bugfixes": [
+          "Fixed an issue where Motion sensors could experience excessive battery drain and fail to detect incorrect mounting."
+        ]
+      },
+      "html": "<h2>Overview</h2><p>UniFi&nbsp;Protect&nbsp;7.4.119 introduces the following bugfix.</p><h2>Bugfixes</h2><ul><li><p>Fixed an issue where Motion sensors could experience excessive battery drain and fail to detect incorrect mounting.</p></li></ul><p></p>",
+      "zuerst_gesehen": "2026-12-16T01:07:35+00:00",
+      "zuletzt_geaendert": "2026-12-16T01:07:35+00:00"
+    },
     {
       "id": "c186c61c-dae9-4138-979a-6cccc883de78",
       "kategorie": "protect-application",
