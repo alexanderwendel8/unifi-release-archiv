@@ -1,8 +1,36 @@
 {
   "kategorie": "unifi-os-dream-machines",
   "feed": "https://community.ui.com/rss/releases/x/b0f0a740-021e-4027-a778-ceba983be74b",
-  "zuletzt_abgerufen": "2026-12-16T01:07:35+00:00",
+  "zuletzt_abgerufen": "2026-12-22T12:39:54+00:00",
   "releases": [
+    {
+      "id": "842fe1c2-b8a0-4fb6-8049-9799b2e200af",
+      "kategorie": "unifi-os-dream-machines",
+      "version": "6.1.12",
+      "titel": "UniFi OS - Dream Machines 6.1.12",
+      "link": "https://community.ui.com/releases/UniFi-OS-Dream-Machines-6-1-12/842fe1c2-b8a0-4fb6-8049-9799b2e200af",
+      "veroeffentlicht": "2026-12-21T18:16:30+00:00",
+      "kanal": "unbekannt",
+      "stable_freigaben": [],
+      "abschnitte": {
+        "Overview": [
+          "UniFi OS 6.1.12 includes the improvements and bugfixes below.",
+          "Bundled",
+          "UniFi Network 10.6.109",
+          "Identity Sync Service 1.8.12"
+        ],
+        "Improvements": [
+          "Improved device stability.",
+          "Updated the Linux kernel, addressing CVE-2026-43037."
+        ],
+        "Bugfixes": [
+          "Fixed an issue where Identity Firewall Policies could fail to block One-Click VPN clients created on UniFi OS 5.1."
+        ]
+      },
+      "html": "<h2>Overview</h2><p>UniFi OS 6.1.12 includes the improvements and bugfixes below.</p><p></p><p></p><p><strong>Bundled</strong></p><ul><li><p>UniFi Network <a target=\"_blank\" rel=\"nofollow\" href=\"https://community.ui.com/releases/r/network/10.6.109\">10.6.109</a></p></li><li><p>Identity Sync Service <a target=\"_blank\" rel=\"nofollow\" href=\"https://community.ui.com/releases/r/identity-sync/1.8.12\">1.8.12</a></p></li></ul><p></p><h2>Improvements</h2><ul><li><p>Improved device stability.</p></li><li><p>Updated the Linux kernel, addressing CVE-2026-43037.</p></li></ul><p></p><h2>Bugfixes</h2><ul><li><p>Fixed an issue where Identity Firewall Policies could fail to block One-Click VPN clients created on UniFi OS 5.1.</p></li></ul><p></p>",
+      "zuerst_gesehen": "2026-12-22T12:39:54+00:00",
+      "zuletzt_geaendert": "2026-12-22T12:39:54+00:00"
+    },
     {
       "id": "32109c82-ce3c-47b5-baa3-0612ae3cae3d",
       "kategorie": "unifi-os-dream-machines",
