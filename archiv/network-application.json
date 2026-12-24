@@ -1,8 +1,35 @@
 {
   "kategorie": "network-application",
   "feed": "https://community.ui.com/rss/releases/x/e6712595-81bb-4829-8e42-9e2630fabcfe",
-  "zuletzt_abgerufen": "2026-12-22T12:39:54+00:00",
+  "zuletzt_abgerufen": "2026-12-24T12:24:38+00:00",
   "releases": [
+    {
+      "id": "a0eee249-cb43-4889-94b4-50691b4cc06e",
+      "kategorie": "network-application",
+      "version": "11.1.67",
+      "titel": "UniFi Network Application 11.1.67",
+      "link": "https://community.ui.com/releases/UniFi-Network-Application-11-1-67/a0eee249-cb43-4889-94b4-50691b4cc06e",
+      "veroeffentlicht": "2026-12-23T16:38:07+00:00",
+      "kanal": "unbekannt",
+      "stable_freigaben": [],
+      "abschnitte": {
+        "Overview": [
+          "UniFi Network Application 11.1.67 includes the improvements and bugfixes listed below."
+        ],
+        "Improvements": [
+          "Improved application stability.",
+          "Improved backup and restore reliability."
+        ],
+        "Additional information": [
+          "Self-Hosted UniFi Deployments",
+          "For self-hosted deployments, we recommend transitioning to UniFi OS Server, which provides the full UniFi OS Platform experience, including the latest features, improvements, and integrations.",
+          "UniFi Cloud Gateways remain our recommended solution for deployments that do not require self-hosting."
+        ]
+      },
+      "html": "<h2>Overview</h2><p>UniFi Network Application 11.1.67 includes the improvements and bugfixes listed below.</p><h2>Improvements</h2><ul><li><p>Improved application stability.</p></li><li><p>Improved backup and restore reliability.</p></li></ul><p></p><h2>Additional information</h2><p></p><p></p><p>&nbsp;</p><p><strong>Self-Hosted UniFi Deployments</strong></p><p>For self-hosted deployments, we recommend transitioning to <a target=\"_blank\" rel=\"nofollow\" href=\"https://ui.com/download/releases/unifi-os-server\">UniFi OS Server</a>, which provides the full UniFi OS Platform experience, including the latest features, improvements, and integrations.</p><p>UniFi Cloud Gateways remain our recommended solution for deployments that do not require self-hosting.</p>",
+      "zuerst_gesehen": "2026-12-24T12:24:38+00:00",
+      "zuletzt_geaendert": "2026-12-24T12:24:38+00:00"
+    },
     {
       "id": "d043fc83-2a42-47f4-ad40-28c72c620923",
       "kategorie": "network-application",
