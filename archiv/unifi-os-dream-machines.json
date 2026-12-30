@@ -1,8 +1,35 @@
 {
   "kategorie": "unifi-os-dream-machines",
   "feed": "https://community.ui.com/rss/releases/x/b0f0a740-021e-4027-a778-ceba983be74b",
-  "zuletzt_abgerufen": "2026-12-29T13:29:59+00:00",
+  "zuletzt_abgerufen": "2026-12-30T12:48:11+00:00",
   "releases": [
+    {
+      "id": "3cdff82f-c376-4a1d-9d95-6e4229de513c",
+      "kategorie": "unifi-os-dream-machines",
+      "version": "6.1.13",
+      "titel": "UniFi OS - Dream Machines 6.1.13",
+      "link": "https://community.ui.com/releases/UniFi-OS-Dream-Machines-6-1-13/3cdff82f-c376-4a1d-9d95-6e4229de513c",
+      "veroeffentlicht": "2026-12-29T17:40:40+00:00",
+      "kanal": "unbekannt",
+      "stable_freigaben": [],
+      "abschnitte": {
+        "Overview": [
+          "UniFi OS 6.1.13 includes the improvements and bugfixes below.",
+          "Bundled",
+          "UniFi Network 10.6.109",
+          "Identity Sync Service 1.8.12"
+        ],
+        "Improvements": [
+          "Updated sudo to 1.9.16p2-3+deb13u9, addressing CVE-2026-96512, CVE-2026-149763, CVE-2026-150135, CVE-2026-155025, and CVE-2026-155918."
+        ],
+        "Bugfixes": [
+          "Fixed the security issues mentioned in Security Advisory Bulletin 075."
+        ]
+      },
+      "html": "<h2>Overview</h2><p>UniFi OS 6.1.13 includes the improvements and bugfixes below.</p><p></p><p></p><p><strong>Bundled</strong></p><ul><li><p>UniFi Network <a target=\"_blank\" rel=\"nofollow\" href=\"https://community.ui.com/releases/r/network/10.6.109\">10.6.109</a></p></li><li><p>Identity Sync Service <a target=\"_blank\" rel=\"nofollow\" href=\"https://community.ui.com/releases/r/identity-sync/1.8.12\">1.8.12</a></p></li></ul><p></p><h2>Improvements</h2><ul><li><p>Updated sudo to 1.9.16p2-3+deb13u9, addressing CVE-2026-96512, CVE-2026-149763, CVE-2026-150135, CVE-2026-155025, and CVE-2026-155918.</p></li></ul><p></p><h2>Bugfixes</h2><ul><li><p>Fixed the security issues mentioned in <a target=\"_blank\" rel=\"nofollow\" href=\"https://community.ui.com/releases/r/security/075\">Security Advisory Bulletin 075</a>.</p></li></ul><p></p>",
+      "zuerst_gesehen": "2026-12-30T12:48:11+00:00",
+      "zuletzt_geaendert": "2026-12-30T12:48:11+00:00"
+    },
     {
       "id": "842fe1c2-b8a0-4fb6-8049-9799b2e200af",
       "kategorie": "unifi-os-dream-machines",

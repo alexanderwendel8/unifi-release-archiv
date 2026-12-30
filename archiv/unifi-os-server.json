@@ -1,8 +1,42 @@
 {
   "kategorie": "unifi-os-server",
   "feed": "https://community.ui.com/rss/releases/x/76650b06-fc47-4892-9c12-25c64c39f842",
-  "zuletzt_abgerufen": "2026-12-29T13:29:59+00:00",
+  "zuletzt_abgerufen": "2026-12-30T12:48:11+00:00",
   "releases": [
+    {
+      "id": "87a46868-6e77-4300-acae-42f2d6d0d7c9",
+      "kategorie": "unifi-os-server",
+      "version": "6.0.27",
+      "titel": "UniFi OS Server 6.0.27",
+      "link": "https://community.ui.com/releases/UniFi-OS-Server-6-0-27/87a46868-6e77-4300-acae-42f2d6d0d7c9",
+      "veroeffentlicht": "2026-12-29T17:40:24+00:00",
+      "kanal": "unbekannt",
+      "stable_freigaben": [],
+      "abschnitte": {
+        "Overview": [
+          "Bundled",
+          "UniFi Network 10.6.109",
+          "Identity Sync Service 1.8.10"
+        ],
+        "Improvements": [
+          "Improved directory synchronization reliability.",
+          "Improved user and group management reliability.",
+          "Updated D-Bus to 1.16.6-0+deb13u1, addressing CVE-2026-120749, CVE-2026-128885, CVE-2026-128886, CVE-2026-128987, CVE-2026-129257, CVE-2026-143951, and CVE-2026-143952.",
+          "Updated glibc to 2.41-12+deb13u6, addressing CVE-2026-84243, CVE-2026-100290, CVE-2026-115819, CVE-2026-121757, CVE-2026-121758, CVE-2026-124024, CVE-2026-126765, and CVE-2026-136270.",
+          "Updated OpenSSL to 3.5.10-1~deb13u1, addressing CVE-2026-35190, CVE-2026-84785, CVE-2026-84786, CVE-2026-88822, CVE-2026-88823, CVE-2026-95691, CVE-2026-95692, CVE-2026-107493, CVE-2026-107494, CVE-2026-107496, CVE-2026-120666, CVE-2026-121482, and CVE-2026-124709.",
+          "Updated zstd to 1.5.7+dfsg-1+deb13u1, addressing CVE-2026-124851.",
+          "Updated shadow to 1:4.17.5-0+deb13u1, addressing CVE-2026-135901 and CVE-2026-150246.",
+          "Updated sudo to 1.9.16p2-3+deb13u9, addressing CVE-2026-149763, CVE-2026-150135, CVE-2026-155025, and CVE-2026-155918."
+        ],
+        "Bugfixes": [
+          "Fixed an issue where One-Click VPN could fail to connect using IPv6.",
+          "Fixed the security issues mentioned in Security Advisory Bulletin 075."
+        ]
+      },
+      "html": "<h2>Overview</h2><p></p><p></p><p><strong>Bundled</strong></p><ul><li><p>UniFi Network <a target=\"_blank\" rel=\"nofollow\" href=\"https://community.ui.com/releases/r/network/10.6.109\">10.6.109</a></p></li><li><p>Identity Sync Service <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://community.ui.com/releases/r/identity-sync/1.8.10\">1.8.10</a></p></li></ul><p></p><h2>Improvements</h2><ul><li><p>Improved directory synchronization reliability.</p></li><li><p>Improved user and group management reliability.</p></li><li><p>Updated D-Bus to 1.16.6-0+deb13u1, addressing CVE-2026-120749, CVE-2026-128885, CVE-2026-128886, CVE-2026-128987, CVE-2026-129257, CVE-2026-143951, and CVE-2026-143952.</p></li><li><p>Updated glibc to 2.41-12+deb13u6, addressing CVE-2026-84243, CVE-2026-100290, CVE-2026-115819, CVE-2026-121757, CVE-2026-121758, CVE-2026-124024, CVE-2026-126765, and CVE-2026-136270.</p></li><li><p>Updated OpenSSL to 3.5.10-1~deb13u1, addressing CVE-2026-35190, CVE-2026-84785, CVE-2026-84786, CVE-2026-88822, CVE-2026-88823, CVE-2026-95691, CVE-2026-95692, CVE-2026-107493, CVE-2026-107494, CVE-2026-107496, CVE-2026-120666, CVE-2026-121482, and CVE-2026-124709.</p></li><li><p>Updated zstd to 1.5.7+dfsg-1+deb13u1, addressing CVE-2026-124851.</p></li><li><p>Updated shadow to 1:4.17.5-0+deb13u1, addressing CVE-2026-135901 and CVE-2026-150246.</p></li><li><p>Updated sudo to 1.9.16p2-3+deb13u9, addressing CVE-2026-149763, CVE-2026-150135, CVE-2026-155025, and CVE-2026-155918.</p></li></ul><p></p><h2>Bugfixes</h2><ul><li><p>Fixed an issue where One-Click VPN could fail to connect using IPv6.</p></li><li><p>Fixed the security issues mentioned in <a target=\"_blank\" rel=\"nofollow\" href=\"https://community.ui.com/releases/r/security/075\">Security Advisory Bulletin 075</a>.</p></li></ul><p></p>",
+      "zuerst_gesehen": "2026-12-30T12:48:11+00:00",
+      "zuletzt_geaendert": "2026-12-30T12:48:11+00:00"
+    },
     {
       "id": "bbfe83c6-3b22-457c-98bb-80ae2520926d",
       "kategorie": "unifi-os-server",

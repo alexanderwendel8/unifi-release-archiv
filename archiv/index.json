@@ -27,8 +27,8 @@
     {
       "kategorie": "security-advisories",
       "datei": "security-advisories.json",
-      "anzahl": 21,
-      "neuestes": "2026-12-21T18:23:41+00:00"
+      "anzahl": 22,
+      "neuestes": "2026-12-30T08:19:31+00:00"
     },
     {
       "kategorie": "switch",
@@ -39,14 +39,14 @@
     {
       "kategorie": "unifi-os-dream-machines",
       "datei": "unifi-os-dream-machines.json",
-      "anzahl": 23,
-      "neuestes": "2026-12-21T18:16:30+00:00"
+      "anzahl": 24,
+      "neuestes": "2026-12-29T17:40:40+00:00"
     },
     {
       "kategorie": "unifi-os-server",
       "datei": "unifi-os-server.json",
-      "anzahl": 11,
-      "neuestes": "2026-12-02T18:34:02+00:00"
+      "anzahl": 12,
+      "neuestes": "2026-12-29T17:40:24+00:00"
     }
   ]
 }
